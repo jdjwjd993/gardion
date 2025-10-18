@@ -1,0 +1,7 @@
+# === Discord Bot Core ===
+discord.py>=2.3.2
+aiohttp>=3.8.5
+
+# === Optional / Verbesserungen ===
+asyncio
+python-dotenv
